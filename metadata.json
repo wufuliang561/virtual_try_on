@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Try-On",
+  "description": "An AI-powered virtual try-on application that allows users to see how different clothing items look on a model. Users can upload a photo of a model, upload various wardrobe items, and drag-and-drop clothing onto the model to generate new outfits.",
+  "requestFramePermissions": []
+}
